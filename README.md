@@ -3,7 +3,7 @@
 [API docs](https://lrmoorejr.github.io/radix-set/)
 
 A sorted associative container -- a `std::set`-like alternative for simple, fixed-shape keys
-(`std::string`, or any integral/floating-point type) that's faster than `std::set` for both
+(`std::string`, or any integral/floating-point type) that's **up to 4x faster** than `std::set` for both
 insert and lookup while staying just as sorted -- see [Performance](#performance). Built on a
 PATRICIA/radix-tree structure that compresses shared key prefixes instead of storing every key's
 bytes in full at every node. RadixSet's sibling, [RadixMap](https://github.com/lrmoorejr/radix-map),
